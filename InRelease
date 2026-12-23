@@ -1,0 +1,30 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Date: Wed, 23 Dec 2026 02:36:41 +0000
+Description: Mises à jour de Sira
+Label: Sira
+Origin: Sira
+MD5Sum:
+ e3450cf53e720fe1f335ba8b388d258b             6029 Packages
+ 73e8db16da99095951be6a106b68fe05             2274 Packages.gz
+ 2d859f6ce6fa38661cc6e8896b4961c0               98 Release
+SHA1:
+ 074de297faf40112282eea0e9d68566b36a6eef3             6029 Packages
+ 031ca2ece7de932da8d515e7978ff5fe7c7b51c9             2274 Packages.gz
+ 4dc0053574b1a8393cfedb6a451a640a84e28165               98 Release
+SHA256:
+ c6d9bd74098785edc5a80087292a081264852439cae7df486ded397b4e0d13ef             6029 Packages
+ 30d3b7a99f439cceeb0a3dd93e2e2b521ef3e1677360d49d3a24a07e626586c5             2274 Packages.gz
+ 2d12e7c237cf1d8870c4c8b79bdeb8cd175b3b02d7df8ef1cfd791c5c4100137               98 Release
+SHA512:
+ 22933140b16c98645381ee8fab306b450f08669a5f551a005db7995eae8fe6149bf39cab337ae6c40d98bb73a0f51179bbccfe77ed8d66da6e075b50de3dd02e             6029 Packages
+ 35f78b1fc6adb9ec49575edb95eaf0c32c91675838a4a24aa6b2518e56912c55abe5d73548df595be19a7a41801a4b5d2314e991e8c69e5de68ae888acbcd44d             2274 Packages.gz
+ 202be6e80331ca859432bf49df04576ae3f6c5c876ebaa5708319b43bf1abdd0f96b2a4de446a2f4c4830bfb2d761d5ceb46f62489849a7f410d3e7cceafb733               98 Release
+-----BEGIN PGP SIGNATURE-----
+
+iHUEARYKAB0WIQTYCIpEe4YCFex3CybrwDdvh0QcigUCayszuQAKCRDrwDdvh0Qc
+iiJvAPwJCSdJ+Z4wVLDqrbYex2a40c4v4s0g58GPOaBlEryQWAEAn6zpgRk9lF6V
+WA0cdQMkgfUUJIaIi7y/t9WMroDArA0=
+=mDOb
+-----END PGP SIGNATURE-----
