@@ -1,30 +1,30 @@
 -----BEGIN PGP SIGNED MESSAGE-----
 Hash: SHA512
 
-Date: Thu, 24 Dec 2026 21:22:27 +0000
+Date: Thu, 24 Dec 2026 23:47:53 +0000
 Description: Mises à jour de Sira
 Label: Sira
 Origin: Sira
 MD5Sum:
- d5e3b19f743e54970036b1bc43fd206b             9080 Packages
- 53051d44a922e8d790773a4acc137ff6             3116 Packages.gz
- c695f0a2c87ebcd3e0cd77c1a2c88d9c               98 Release
+ 2a4f2bf728744535279cc6dd7fd9de78            10261 Packages
+ ceb5ae5f4f9f42909969e35c78a31f7d             3517 Packages.gz
+ c3dba04c5e222f4584aee990b5fd9a05               98 Release
 SHA1:
- 76a7527c3be5129e22f5256950201a0ed952d505             9080 Packages
- df930bec303d5830234c57473e03c08d433ac4ee             3116 Packages.gz
- 1dca4a45eea3d4749471385359e7e702e38a7fdc               98 Release
+ 8b92780644ab7100b8da6aee3e4346e839bf3c48            10261 Packages
+ 6e59d568e35e9121e3aa9fa3a7adf60f708e2685             3517 Packages.gz
+ 322a3a84f13b86b4adb5f29bd378d136c59d47f7               98 Release
 SHA256:
- 24e5116f7274faccdafd27a04cd7f003702290f69d1601da692521dc12462ccb             9080 Packages
- f9ded8ec020ec8e0a179dc4f3e88ce00404f868907987ed39268b871de78c982             3116 Packages.gz
- e63e2efdbfa3af69d3713bdd768b85aed8796698c4cd4775d94138f70f5d87ba               98 Release
+ 20fae11504d76e24e98d5867912768c46b7357ac8ee21cfe7a4cb53a51ba990c            10261 Packages
+ 74422ed958cff24fc35fe8bd0632a1b2c2b687bee8b846af1f996cf4881fb48b             3517 Packages.gz
+ 3a9008f86e3cbc7e4605bbb3158b0e33cea6940ba732ee4c65c91d43db60c5c7               98 Release
 SHA512:
- 7d5c3fa73d1c32e579a8bf1bf9396e4d3102ad36303ebb8794a6fa49e42e7a98039daf376e005a13a085bf7771d565774baf30e67705f7ae80e5d55cf7716c9d             9080 Packages
- e837f7082a7e999cfb7b05778f9a6886c343511c38df6d93f6b9c20e127df72b4155a1e0cf4e7e286d514a3d9c9616c969bd9cf9d8fdfbeef01e6d4c265b7f63             3116 Packages.gz
- 38d2d0a0a078051162f0e1aeab79ac38e8d94460c25304cd6549cd6e44e18596e4d9cef30bf2326955ad1417803f0c36d80239ef19407abe0b0c15746e49b5ac               98 Release
+ 0d7c9febdd9c71884860ebddb47b8ff11b524da3000d0029aa3b425de411284f529ed329f69f5d0efd53f5124c6f5bec1c6a2ed4257ff81702c0f954b666efca            10261 Packages
+ a0c992e02e882ef80920d4e970368ca16a1d701f3ccb7136a910db5e31f4d9547d2025d29c5bdf1a9fa2ab1e26a7cbf06e83c88ade38bc826e63845b23e7ff83             3517 Packages.gz
+ 3b3c0d733e5c018bb9475f06251996d7975a7b858db7050708578a2ae3e752236646e6f56a3d0ee8ac642cbdd4823dbbc84677f94b2b6a41dca457603db78890               98 Release
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYKAB0WIQTYCIpEe4YCFex3CybrwDdvh0QcigUCay2NEwAKCRDrwDdvh0Qc
-iswMAQCMPseIKzXLlaHbj7GfFp22Sga8SpF2PUSMbDgq4tbUAgD/dpUmO1bepcBz
-+UQLmAljOWyU9Mfh5EMUbo+mVXTvsAk=
-=SIoG
+iHUEARYKAB0WIQTYCIpEe4YCFex3CybrwDdvh0QcigUCay2vKQAKCRDrwDdvh0Qc
+ihSmAP4nX6dfgUhaNYaBtQUZWFvKQIcuSRoMLeDXb0XTEhzJAAD/YzJYQLdCxsqj
+MGO9kr7s3ELNQ+2lQ76OJLHVhiLzbAM=
+=x9a8
 -----END PGP SIGNATURE-----
