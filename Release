@@ -1,20 +1,20 @@
-Date: Thu, 24 Dec 2026 00:29:29 +0000
+Date: Thu, 24 Dec 2026 00:47:32 +0000
 Description: Mises à jour de Sira
 Label: Sira
 Origin: Sira
 MD5Sum:
- 4ca47c97f0a04fa5ee5117becea61cbe             6072 Packages
- c3d26fac036a370b20a2ec75831c62bf             2300 Packages.gz
- 12909f2ae87d2c0236a8326331de5e08               98 Release
+ 8f6b992e6533f47f4fbc0bc804f65d33             7111 Packages
+ e5fb533f7f1f1acdc4e599dee53a953a             2576 Packages.gz
+ 0199b4b73c6e162572e7df1d21ea4b81               98 Release
 SHA1:
- b2ba9946d6fcabe5b15e337a43dd4e2bf762e9fc             6072 Packages
- 3e0aeafddda11f86f9d83c3edd07d9863e0a2165             2300 Packages.gz
- ec670f3d78281259660fc54851c4bd7a7a28567d               98 Release
+ 004449dba459962500b976e971b16e724fe103c5             7111 Packages
+ c2438c5efa24a563b96399aea7b2edde831fd545             2576 Packages.gz
+ 22316690f450d4edc82726517cfe798d08f40fe6               98 Release
 SHA256:
- ea9647419bc50c02832c86abf591ad668890457416793b5a5531c0e820314f03             6072 Packages
- 140831d33d6eb540dbe339a0f8d4170de3ae21451d2aea388cae5b82c757fdb0             2300 Packages.gz
- 978f87fd0142cf30cec50f95c503424554fe306cfecf647a152febe717ed3ce8               98 Release
+ 229301170c1b28c4bb5d7564174d7e7d398555260e78b43c71f878fd94f9c0f0             7111 Packages
+ 6938ed884fddc9afd0b71ce8232316c697936bfd51ae7fd5d8c268c659f98ff4             2576 Packages.gz
+ 3f1b00048c737efe71bb6b29ca932140c26416596d7b976eebe8f10caf1d515d               98 Release
 SHA512:
- b0598c5dc4bf17dd2594b243a5a643e9d6949939ffbe120e6f80a2aa0ce60d94c96c459fc402cdc4045108584a70af60e8c2cb9279c8c4a77ef8f4812a0b730c             6072 Packages
- b233cc82cafbccd7e67fda648332c4ac19e1b5a372696bea7b39f21b7157d834ddfcdd4f1e7b3467bef47725b72604c08ec9e20b269049ca3a091f0b897b9192             2300 Packages.gz
- d5f1bd8636881b6a4bee6700306ea014b1c507240a6ee4eada8db2305cbaa3b18eb4e23ac18dc4eecae7ff655b2dabb07abbc5013b2ad2c6405b4af3942cc5ce               98 Release
+ a2ae47d2a79e06deceff6e788e168728fc0db7a24f7a71904fc08be91cc22159becc9b217ec5ac459d6710e70921507c6d78564932eb0b155a7c54fde5a49c43             7111 Packages
+ 593b15be26f97cbf2b8aa21c725a4d23e9077f2a29d86b38ed33d3f2384c0d8d37ee684997c143385c9c78eb2593d95af917eaad4c58805c957e677632b6a946             2576 Packages.gz
+ 1773471092ecee22c67bd28c0dab45c0a49ddb11c1e5bc624fe92af5fdd77c8cce381d3ef9980c1edfb005088dddd35aebbad15f1cc1e762492b4f7b19899daf               98 Release

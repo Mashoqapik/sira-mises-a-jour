@@ -1,13 +1,13 @@
 Package: sira-accueil
-Version: 0.1.0+git20261224002855
+Version: 0.1.0+git20261224004627
 Architecture: all
 Maintainer: Mashoqapik <245049350+Mashoqapik@users.noreply.github.com>
 Depends: kwin-wayland, sddm, pkexec, python3, python3-pyside6.qtcore, python3-pyside6.qtgui, python3-pyside6.qtqml, python3-pyside6.qtquick, qt6-wayland, qml6-module-qtquick, qml6-module-qtquick-layouts, qml6-module-qtquick-window, network-manager, passwd, systemd, fonts-noto-core, sira-branding
-Filename: ./sira-accueil_0.1.0+git20261224002855_all.deb
-Size: 14608
-MD5sum: 410cb3a2ad8c0dc6efe8a321dfdf7657
-SHA1: 8a34e7192b14b5051ea98e013b40fd2e52175b3a
-SHA256: 75708edf2f1d9659cd2515e478e1d5c624ef9deb2a882480b6848cf817dd07a4
+Filename: ./sira-accueil_0.1.0+git20261224004627_all.deb
+Size: 14596
+MD5sum: 2fb87844e69bcfd982fb55001a7a5a38
+SHA1: 1c9aabbf57a1a40f0b56ada1fce810cf0b011fed
+SHA256: df0fcd7287ea23b3e2bb7aa724a87f8a86926ca01fadca9f64593054f284b8f8
 Section: admin
 Priority: optional
 Description: Accueil du premier démarrage de Sira
@@ -16,15 +16,15 @@ Description: Accueil du premier démarrage de Sira
  l'ordinateur, puis l'écran de connexion.
 
 Package: sira-base
-Version: 0.1.0+git20261224002855
+Version: 0.1.0+git20261224004627
 Architecture: all
 Maintainer: Mashoqapik <245049350+Mashoqapik@users.noreply.github.com>
 Depends: flatpak, systemd, apt, sudo
-Filename: ./sira-base_0.1.0+git20261224002855_all.deb
+Filename: ./sira-base_0.1.0+git20261224004627_all.deb
 Size: 3184
-MD5sum: 26cd4f936f05466dfa777cff60e8d60e
-SHA1: 777899d8848686842dc4b2421b8f479a57cbb012
-SHA256: 2aff28db3911270f4519f04fafe23c65e109825540f3b8302e5ead6777a46ece
+MD5sum: cad5f1c496a949d2cefdfbacc0c2904b
+SHA1: 030d6e5425a1f7b608f9389390d468afdb2cfd2c
+SHA256: 6f30d8c23ba6e922d3a508b0f3720d7b58d4a5be728a0c7d7c4332ca7a582397
 Section: admin
 Priority: optional
 Description: Règles système de Sira
@@ -34,76 +34,92 @@ Description: Règles système de Sira
  Installe aussi les mises à jour rapides de Sira (dépôt sira-mises-a-jour).
 
 Package: sira-branding
-Version: 0.1.0+git20261224002855
+Version: 0.1.0+git20261224004627
 Architecture: all
 Maintainer: Mashoqapik <245049350+Mashoqapik@users.noreply.github.com>
 Depends: base-files
-Filename: ./sira-branding_0.1.0+git20261224002855_all.deb
-Size: 828312
-MD5sum: d45d6c9d71e49a7b256693f4973610c0
-SHA1: 9395c4b0d2f6907df164476a90d3648147130971
-SHA256: f14c6e03a2d4fa32bd0670fa79308e12f56590985c0dfb43bb3a8267b7a3fb5d
+Filename: ./sira-branding_0.1.0+git20261224004627_all.deb
+Size: 828296
+MD5sum: b46704aec9df2324b27acc1b571031a7
+SHA1: 16b7b75423291e48e36566556e336f823e1d41ac
+SHA256: 9f9265d44d1ec0d480d75e885391ba1780f8c06fde03c7236ebd65b1835d206d
 Section: misc
 Priority: optional
 Description: Identité de Sira
  Nom du système, informations de version et fond d'écran.
 
 Package: sira-installer
-Version: 0.1.0+git20261224002855
+Version: 0.1.0+git20261224004627
 Architecture: all
 Maintainer: Mashoqapik <245049350+Mashoqapik@users.noreply.github.com>
 Depends: calamares, os-prober, sudo
-Filename: ./sira-installer_0.1.0+git20261224002855_all.deb
-Size: 519072
-MD5sum: f984e188e7fa7f93ef065a879c61fd89
-SHA1: 0ab96d52f5e5468d48a831d18ff0fa3cf3ed74d8
-SHA256: 661cb9fe9128e4597731617918e2f1395f47c4c4b9319dab85e5c888959c4ee7
+Filename: ./sira-installer_0.1.0+git20261224004627_all.deb
+Size: 519076
+MD5sum: 269ec4cebeebb1ae511fac410400fe5b
+SHA1: afed778547dca7a5ef2a0f4ba96916d998d58a57
+SHA256: 6bb0fd5326b3d33de75c29986cf9dd42df6e6d0f93a7de5e50e88d6cb6e238fc
 Section: admin
 Priority: optional
 Description: Installateur de Sira
  Réglages et identité de Calamares pour installer Sira depuis la session live.
 
 Package: sira-menu
-Version: 0.1.0+git20261224002855
+Version: 0.1.0+git20261224004627
 Architecture: all
 Maintainer: Mashoqapik <245049350+Mashoqapik@users.noreply.github.com>
 Depends: plasma-workspace, plasma-desktop, qml6-module-qtquick-layouts
-Filename: ./sira-menu_0.1.0+git20261224002855_all.deb
-Size: 5820
-MD5sum: 89578223cccd9ce17440d3b8ce848c1b
-SHA1: b37ba5ac2d8961326b80e922162f57c959edcf5c
-SHA256: 8872bd4838eaf21c1e1bb2e85f196895d621387925b15a04f06499beebbe04b1
+Filename: ./sira-menu_0.1.0+git20261224004627_all.deb
+Size: 5828
+MD5sum: dc2d5e3e79fe44a7d923ca4517ac11dd
+SHA1: 3ca689a5b6794b8f6078eea6a4fb8829409d2397
+SHA256: ad0bd75fa2aef331de649652101d3f60e59daf4efb2ccfc4bdd1a24c13571849
 Section: misc
 Priority: optional
 Description: Menu Démarrer de Sira
  Recherche, applications épinglées, toutes les applications,
  fichiers récents, compte et alimentation.
 
+Package: sira-parametres
+Version: 0.1.0+git20261224004627
+Architecture: all
+Maintainer: Mashoqapik <245049350+Mashoqapik@users.noreply.github.com>
+Depends: python3, python3-pyside6.qtcore, python3-pyside6.qtgui, python3-pyside6.qtqml, python3-pyside6.qtquick, qt6-wayland, qml6-module-qtquick, qml6-module-qtquick-layouts, qml6-module-qtquick-controls, qml6-module-qtquick-dialogs, qml6-module-qtquick-window, libkscreen-bin, pulseaudio-utils, network-manager, bluez, power-profiles-daemon, accountsservice, libglib2.0-bin, libkf6config-bin, plasma-workspace, pkexec, systemd
+Filename: ./sira-parametres_0.1.0+git20261224004627_all.deb
+Size: 21944
+MD5sum: 8f325ca03026c76d81968a75a424b49b
+SHA1: d48b38ee6212ddc6b1a6b3f44655b4d26b5e885e
+SHA256: 3c2ad6ff6864456c3e2950119aa368747b7d5c7f56cbea986cfa12fa80443457
+Section: misc
+Priority: optional
+Description: Paramètres de Sira
+ Application de réglages du système : écran, son, alimentation, réseau,
+ Bluetooth, personnalisation, comptes, applications et mises à jour.
+
 Package: sira-plymouth
-Version: 0.1.0+git20261224002855
+Version: 0.1.0+git20261224004627
 Architecture: all
 Maintainer: Mashoqapik <245049350+Mashoqapik@users.noreply.github.com>
 Depends: plymouth, plymouth-label
-Filename: ./sira-plymouth_0.1.0+git20261224002855_all.deb
+Filename: ./sira-plymouth_0.1.0+git20261224004627_all.deb
 Size: 347504
-MD5sum: 2278d6b73aa919a1db7e017996478e20
-SHA1: b30c1beb2131e9d08a1a15526a2c5d3a2c35a0a6
-SHA256: 002950636df8a9c586803d8ba1f040bf315bb1a18dc0a442836735e2619e31d4
+MD5sum: 057ea20b6d5d5df8c8ae5cc7ce9b5606
+SHA1: 82c14d758adc27a02e3a73e63d594b77b83c618a
+SHA256: 0f79ce189f604753c73bcfb2d6a78fd63bbba9eac658e442cf35c30165522f73
 Section: misc
 Priority: optional
 Description: Animation de démarrage de Sira
  Fond blanc, logo Sira au centre et anneau de chargement qui tourne.
 
 Package: sira-reglages
-Version: 0.1.0+git20261224002855
+Version: 0.1.0+git20261224004627
 Architecture: all
 Maintainer: Mashoqapik <245049350+Mashoqapik@users.noreply.github.com>
-Depends: plasma-workspace, plasma-nm, plasma-pa, bluedevil, powerdevil, qml6-module-org-kde-bluezqt, qml6-module-qtquick-layouts, qml6-module-qtquick-controls
-Filename: ./sira-reglages_0.1.0+git20261224002855_all.deb
-Size: 8508
-MD5sum: fb8048ba7c82a93c76f8a36031e51f76
-SHA1: 281e820c16fe40983d981e14e355122018a5d77a
-SHA256: f3c7e578483075ff8b0ef722239b662809d94a0acae437b8e388919220b41190
+Depends: sira-parametres, plasma-workspace, plasma-nm, plasma-pa, bluedevil, powerdevil, qml6-module-org-kde-bluezqt, qml6-module-qtquick-layouts, qml6-module-qtquick-controls
+Filename: ./sira-reglages_0.1.0+git20261224004627_all.deb
+Size: 8516
+MD5sum: 8b467e42d5ed22c18fb5a9e446969092
+SHA1: 1915d7f59846be807e96ae92f6f80ab756dad7b2
+SHA256: ba6a95e2e12bcd694f5d17ec091cc800244c95c061e36e0036dec7778dcbe0fb
 Section: misc
 Priority: optional
 Description: Réglages rapides de Sira
@@ -111,30 +127,30 @@ Description: Réglages rapides de Sira
  mode avion, mode sombre, ne pas déranger, son, luminosité et calendrier.
 
 Package: sira-sddm
-Version: 0.1.0+git20261224002855
+Version: 0.1.0+git20261224004627
 Architecture: all
 Maintainer: Mashoqapik <245049350+Mashoqapik@users.noreply.github.com>
 Depends: sddm (>= 0.21), kwin-wayland, layer-shell-qt, qt6-wayland, qml6-module-qtquick-controls, qml6-module-qtquick-layouts
-Filename: ./sira-sddm_0.1.0+git20261224002855_all.deb
+Filename: ./sira-sddm_0.1.0+git20261224004627_all.deb
 Size: 320568
-MD5sum: df1c82b112c808bee9e4e8678dd33742
-SHA1: 3f7b0d5c74a503ff56984affa007a5de4414d492
-SHA256: 84396fec4d2285fa75fa4ee8e93896fcb483e7b239b1b60ad93047207ee4a829
+MD5sum: 3b0c9a1b81c56f68c9d7f4cbfddfbb74
+SHA1: 748b674aae038726b48ae22af6d3468343c1239a
+SHA256: ca44597c09e39b2ddd7ddd6d69d21f0da02a52d603e868412a8fd95612959783
 Section: misc
 Priority: optional
 Description: Écran de connexion de Sira
  Écran verrouillé avec grande horloge, puis connexion sur fond flouté.
 
 Package: sira-theme
-Version: 0.1.0+git20261224002855
+Version: 0.1.0+git20261224004627
 Architecture: all
 Maintainer: Mashoqapik <245049350+Mashoqapik@users.noreply.github.com>
 Depends: plasma-desktop, plasma-workspace, breeze, breeze-icon-theme, sira-branding, sira-menu, sira-reglages
-Filename: ./sira-theme_0.1.0+git20261224002855_all.deb
+Filename: ./sira-theme_0.1.0+git20261224004627_all.deb
 Size: 367392
-MD5sum: 375b06838bba6f043bbfe04d0d909634
-SHA1: 27c14b8de20c7eccdc7fc531a429483515a888fb
-SHA256: 201bfce715974f6db9b5900b52203ba39362e7063bbbf7049479c50bf905a34e
+MD5sum: fb20ebb74cac63f7c98bdf53ab19d8df
+SHA1: dee6d20a419ef2bc855dd4eccc5cc7f6f9142062
+SHA256: e407cadb2e10c2cf863201c471a2b6983818344a1b20bfbfceea15acbe13afbf
 Section: misc
 Priority: optional
 Description: Thème du bureau de Sira
