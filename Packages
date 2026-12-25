@@ -1,13 +1,13 @@
 Package: sira-accueil
-Version: 0.1.0+git20261225133522
+Version: 0.1.0+git20261225142120
 Architecture: all
 Maintainer: Mashoqapik <245049350+Mashoqapik@users.noreply.github.com>
 Depends: sira-base, kwin-wayland, sddm, pkexec, python3, python3-pyside6.qtcore, python3-pyside6.qtgui, python3-pyside6.qtqml, python3-pyside6.qtquick, qt6-wayland, qml6-module-qtquick, qml6-module-qtquick-layouts, qml6-module-qtquick-window, network-manager, passwd, systemd, fonts-noto-core, fonts-inter, sira-branding
-Filename: ./sira-accueil_0.1.0+git20261225133522_all.deb
+Filename: ./sira-accueil_0.1.0+git20261225142120_all.deb
 Size: 15036
-MD5sum: 8e9d18f4f4a0189ba62545911e4ad93f
-SHA1: 9e75a4b9b1b016dc90d8abf0b9e0526a8aef102e
-SHA256: eaf9001981c4d1d3c64de60a64bac8904890b51d070dbeaab37a031bb93b3012
+MD5sum: 91d6b64965416da41b52b9d5db1dee0a
+SHA1: 241da8727e0d0198852a07653d4b198c5000a54c
+SHA256: 8df7db3eb2f0a8cfa5ebbfa58d07a955819350b766147092ce468327c3f796bd
 Section: admin
 Priority: optional
 Description: Accueil du premier démarrage de Sira
@@ -16,15 +16,15 @@ Description: Accueil du premier démarrage de Sira
  l'ordinateur, puis l'écran de connexion.
 
 Package: sira-base
-Version: 0.1.0+git20261225133522
+Version: 0.1.0+git20261225142120
 Architecture: all
 Maintainer: Mashoqapik <245049350+Mashoqapik@users.noreply.github.com>
-Depends: flatpak, systemd, apt, sudo, python3, pciutils, ubuntu-drivers-common
-Filename: ./sira-base_0.1.0+git20261225133522_all.deb
-Size: 130548
-MD5sum: 9c148ede9785069a0fd594aa7d958683
-SHA1: 8062f7e5c7a00f0a602c89480c2d4010b11c20e7
-SHA256: 77c3a67ad1d747e6a6bf7dd4fc4d230a0274b145b904f16815f73d45e4ed3c27
+Depends: flatpak, systemd, apt, sudo, python3, pciutils, ubuntu-drivers-common, efibootmgr
+Filename: ./sira-base_0.1.0+git20261225142120_all.deb
+Size: 132104
+MD5sum: d1469515fa859802e6f676f29b14a427
+SHA1: 7f4064d1b69de248c838c7630b018a79fbf79962
+SHA256: eb69655def1ce5e23582a1a3163a80ec9b955332d140c1a11234f007d7919c89
 Section: admin
 Priority: optional
 Description: Règles système de Sira
@@ -34,30 +34,30 @@ Description: Règles système de Sira
  Installe aussi les mises à jour rapides de Sira (dépôt sira-mises-a-jour).
 
 Package: sira-branding
-Version: 0.1.0+git20261225133522
+Version: 0.1.0+git20261225142120
 Architecture: all
 Maintainer: Mashoqapik <245049350+Mashoqapik@users.noreply.github.com>
 Depends: base-files
-Filename: ./sira-branding_0.1.0+git20261225133522_all.deb
-Size: 907132
-MD5sum: 0bb2d098a62631584f7a4f16d07ebc2f
-SHA1: 0b9055da6bb5bf92c23c879edcb0ba96009f20fb
-SHA256: a5d3f08b14ff12335ab2bc9d33320cd3877e0c9877105a839bad3ee19259f5f2
+Filename: ./sira-branding_0.1.0+git20261225142120_all.deb
+Size: 907112
+MD5sum: 03ffa8aec8cd3bcc5e4fb6f479ea5663
+SHA1: c4964a597aec3e8a2bfdbaedb6b1d7ca8dd5e92e
+SHA256: 6a6af2d1853e264226b297bb9ce4372806f24077fe024c0409ec1f4e0fbb9f6a
 Section: misc
 Priority: optional
 Description: Identité de Sira
  Nom du système, informations de version et fond d'écran.
 
 Package: sira-fichiers
-Version: 0.1.0+git20261225133522
+Version: 0.1.0+git20261225142120
 Architecture: all
 Maintainer: Mashoqapik <245049350+Mashoqapik@users.noreply.github.com>
 Depends: sira-ui, sira-logiciels, python3, python3-pyside6.qtcore, python3-pyside6.qtgui, python3-pyside6.qtqml, python3-pyside6.qtquick, qt6-wayland, qml6-module-qtquick, qml6-module-qtquick-layouts, qml6-module-qtquick-controls, qml6-module-qtquick-window, libglib2.0-bin, udisks2, util-linux, kde-cli-tools, xdg-user-dirs
-Filename: ./sira-fichiers_0.1.0+git20261225133522_all.deb
+Filename: ./sira-fichiers_0.1.0+git20261225142120_all.deb
 Size: 26008
-MD5sum: f562a81350af81a18794105d7e61ec13
-SHA1: e996dbf4ce6c903916f5201e0ec24fdc8f933c0c
-SHA256: 28cbcbaa94ed9b5e5bcf80157a30dc85d41b1e9b1784d9d8f3b31531be0d31b3
+MD5sum: 10b28ebdfc7c83e2c551761c881ec00a
+SHA1: 4f2381170c86735969bc5c3b8b7595651877f212
+SHA256: 36f2df2f6576c6936474f99206e8a1eaf029b5baa55040f768aa09fe55c3267a
 Section: misc
 Priority: optional
 Description: Explorateur de fichiers de Sira
@@ -65,30 +65,30 @@ Description: Explorateur de fichiers de Sira
  clés USB, avec la logique de Windows et le style de Sira.
 
 Package: sira-installer
-Version: 0.1.0+git20261225133522
+Version: 0.1.0+git20261225142120
 Architecture: all
 Maintainer: Mashoqapik <245049350+Mashoqapik@users.noreply.github.com>
 Depends: calamares, os-prober, sudo
-Filename: ./sira-installer_0.1.0+git20261225133522_all.deb
-Size: 267220
-MD5sum: 7dbe8745f45eae869dc0f613b18f3834
-SHA1: eeb9d607d36e729ee190b045530d1fe956147226
-SHA256: 49b81fb408dab9527f8a8f0701537a14786ab30a2cb511ba2effeddc87e1fe3d
+Filename: ./sira-installer_0.1.0+git20261225142120_all.deb
+Size: 267224
+MD5sum: be9b51be3db427975813702db409879b
+SHA1: 5fd6339bcb8557a19490e4c308c31bfd69c2bd73
+SHA256: 04605f19153ee3d072a91012e3576e0709312fd52b433ac19c0567d28c80111a
 Section: admin
 Priority: optional
 Description: Installateur de Sira
  Réglages et identité de Calamares pour installer Sira depuis la session live.
 
 Package: sira-logiciels
-Version: 0.1.0+git20261225133522
+Version: 0.1.0+git20261225142120
 Architecture: all
 Maintainer: Mashoqapik <245049350+Mashoqapik@users.noreply.github.com>
 Depends: sira-ui, python3, python3-pefile, python3-pyside6.qtcore, python3-pyside6.qtgui, python3-pyside6.qtqml, python3-pyside6.qtquick, qt6-wayland, qml6-module-qtquick, qml6-module-qtquick-layouts, qml6-module-qtquick-controls, qml6-module-qtquick-dialogs, qml6-module-qtquick-window, bubblewrap, msitools, osslsigncode, ca-certificates, xdg-user-dirs, desktop-file-utils, shared-mime-info, kde-cli-tools, xwayland, flatpak, pkexec
-Filename: ./sira-logiciels_0.1.0+git20261225133522_all.deb
+Filename: ./sira-logiciels_0.1.0+git20261225142120_all.deb
 Size: 27520
-MD5sum: 6676b771adc89000a8daaa511e88d0ee
-SHA1: 8dd822e1b6a2d445b828d16aba2c0fcdd8bbb99c
-SHA256: cc8c73240eeef687a943a290f036aedb4caf51a769d289071e77a753074d12af
+MD5sum: dde2063344c7de8e8b9abc99659dfd52
+SHA1: 92b8a87d6360a4ee2b0001f2b8e93c21436aec7c
+SHA256: 73d08661a3f781d8eafaf8ddce1b418388ee475143169118da33e954f164164e
 Section: admin
 Priority: optional
 Description: Installation de logiciels par double-clic dans Sira
@@ -96,15 +96,15 @@ Description: Installation de logiciels par double-clic dans Sira
  Windows a son propre environnement, isolé des fichiers personnels.
 
 Package: sira-menu
-Version: 0.1.0+git20261225133522
+Version: 0.1.0+git20261225142120
 Architecture: all
 Maintainer: Mashoqapik <245049350+Mashoqapik@users.noreply.github.com>
 Depends: sira-ui, plasma-workspace, plasma-desktop, qml6-module-qtquick-layouts
-Filename: ./sira-menu_0.1.0+git20261225133522_all.deb
-Size: 6608
-MD5sum: 5ecef4a7ffde60e693bd9069c43aecd2
-SHA1: 2cb2f98beb1c0c0df9789f6becbdf9129b3b0726
-SHA256: cc6e8b5af5831ccecf2696317c43411f3850f1d785e8011df0c56f74bbc4ac98
+Filename: ./sira-menu_0.1.0+git20261225142120_all.deb
+Size: 6760
+MD5sum: bb13abaaad071b66f967f940bca04453
+SHA1: 3f4b06b79c6b8cbbfe64bd29612349dc363cfd62
+SHA256: dfafb7f97a85d1b507e870364b077be77e717ae0c40a2babbe58af0a5d0d7d5c
 Section: misc
 Priority: optional
 Description: Menu Démarrer de Sira
@@ -112,15 +112,15 @@ Description: Menu Démarrer de Sira
  fichiers récents, compte et alimentation.
 
 Package: sira-parametres
-Version: 0.1.0+git20261225133522
+Version: 0.1.0+git20261225142120
 Architecture: all
 Maintainer: Mashoqapik <245049350+Mashoqapik@users.noreply.github.com>
 Depends: sira-base, sira-ui, python3, python3-pyside6.qtcore, python3-pyside6.qtgui, python3-pyside6.qtqml, python3-pyside6.qtquick, qt6-wayland, qml6-module-qtquick, qml6-module-qtquick-layouts, qml6-module-qtquick-controls, qml6-module-qtquick-dialogs, qml6-module-qtquick-window, libkscreen-bin, pulseaudio-utils, network-manager, bluez, power-profiles-daemon, accountsservice, libglib2.0-bin, libkf6config-bin, plasma-workspace, pkexec, systemd
-Filename: ./sira-parametres_0.1.0+git20261225133522_all.deb
-Size: 21584
-MD5sum: 8e86a622e9456483693e339a6e31a80a
-SHA1: b669746c6146582c2534c99f3daf492a0865637b
-SHA256: 2127d97c01ba83c203937ae779533e979e2dbcd96c8b35b739bcc5e644c88894
+Filename: ./sira-parametres_0.1.0+git20261225142120_all.deb
+Size: 22088
+MD5sum: b95763ab2cacff6db0e3c53c89d8618a
+SHA1: 180fe2a8bbc8de6c24449b29039e0e29cc01017f
+SHA256: 09392e9414227d5e5e52180a272fdc44748de6ddf111291d15b58f33319783fc
 Section: misc
 Priority: optional
 Description: Paramètres de Sira
@@ -128,30 +128,30 @@ Description: Paramètres de Sira
  Bluetooth, personnalisation, comptes, applications et mises à jour.
 
 Package: sira-plymouth
-Version: 0.1.0+git20261225133522
+Version: 0.1.0+git20261225142120
 Architecture: all
 Maintainer: Mashoqapik <245049350+Mashoqapik@users.noreply.github.com>
 Depends: plymouth, plymouth-label
-Filename: ./sira-plymouth_0.1.0+git20261225133522_all.deb
-Size: 347504
-MD5sum: 71ae95e4d0cd596f7c8258d07757eebf
-SHA1: 9a061f985c67f7a86557bbd9efb0cc01a123b4aa
-SHA256: f1aacb40ca20aaf5196ecf67d85903c379eb376af8ab8e4733441e5fc2fcda89
+Filename: ./sira-plymouth_0.1.0+git20261225142120_all.deb
+Size: 347500
+MD5sum: 0abf23c6db4f90c1e682e2797f79845f
+SHA1: d1fca4f934043729bcf3bfd53d839129efa6073a
+SHA256: 5b7115afc0cf28f0adf8a8794c6357a7905ca8e231fbc138d6b31726d8897ee5
 Section: misc
 Priority: optional
 Description: Animation de démarrage de Sira
  Fond blanc, logo Sira au centre et anneau de chargement qui tourne.
 
 Package: sira-reglages
-Version: 0.1.0+git20261225133522
+Version: 0.1.0+git20261225142120
 Architecture: all
 Maintainer: Mashoqapik <245049350+Mashoqapik@users.noreply.github.com>
 Depends: sira-ui, sira-parametres, plasma-workspace, plasma-nm, plasma-pa, bluedevil, powerdevil, qml6-module-org-kde-bluezqt, qml6-module-qtquick-layouts, qml6-module-qtquick-controls
-Filename: ./sira-reglages_0.1.0+git20261225133522_all.deb
+Filename: ./sira-reglages_0.1.0+git20261225142120_all.deb
 Size: 9488
-MD5sum: a82e4ec3b668be302fcb523be3836c40
-SHA1: e46f50e8b45ebfd913058f3ba3e463f08c88378f
-SHA256: d51947e8b79aed9d7c16682211114d988e2cbae2365fc10d22381423ccf40dbd
+MD5sum: 1efe50b1de72d72c6f1021f6f56c1219
+SHA1: fc07cefb645fce9390b6a6a2989d9f80723390f8
+SHA256: d27cea790abcf7ee93e9b8f40e1f467c2528579db617c601c7f6f8b9e2227223
 Section: misc
 Priority: optional
 Description: Réglages rapides de Sira
@@ -159,31 +159,31 @@ Description: Réglages rapides de Sira
  mode avion, mode sombre, ne pas déranger, son, luminosité et calendrier.
 
 Package: sira-sddm
-Version: 0.1.0+git20261225133522
+Version: 0.1.0+git20261225142120
 Architecture: all
 Maintainer: Mashoqapik <245049350+Mashoqapik@users.noreply.github.com>
 Depends: sddm (>= 0.21), kwin-wayland, layer-shell-qt, qt6-wayland, qml6-module-qtquick-controls, qml6-module-qtquick-layouts, fonts-inter
-Filename: ./sira-sddm_0.1.0+git20261225133522_all.deb
+Filename: ./sira-sddm_0.1.0+git20261225142120_all.deb
 Size: 231812
-MD5sum: ff2d610fbee22d141524c72749634fbe
-SHA1: 929febdfa966030becb765695e65606c2958ec1f
-SHA256: 282351d3043fac2d11db9bc7b3f8dac338a7ec2ef7b5d280243bf321e7f9f71e
+MD5sum: abd2a1302753f181b094061c26d30aae
+SHA1: 94ec5a1b26b4bc954f614200b5aaae06d64441bb
+SHA256: eb00938ff43b214833ff71f0f7fb261e443aec8deb4de42239131605f5a38210
 Section: misc
 Priority: optional
 Description: Écran de connexion de Sira
  Écran verrouillé avec grande horloge, puis connexion sur fond flouté.
 
 Package: sira-theme
-Version: 0.1.0+git20261225133522
+Version: 0.1.0+git20261225142120
 Architecture: all
 Maintainer: Mashoqapik <245049350+Mashoqapik@users.noreply.github.com>
 Depends: sira-ui, sira-fichiers, fonts-inter, fonts-jetbrains-mono, qt6-svg-plugins, plasma-desktop, plasma-workspace, breeze, breeze-icon-theme, sira-branding, sira-menu, sira-reglages
 Recommends: kde-spectacle
-Filename: ./sira-theme_0.1.0+git20261225133522_all.deb
+Filename: ./sira-theme_0.1.0+git20261225142120_all.deb
 Size: 379104
-MD5sum: a3f9282471bfaf51fa9e38c53736b021
-SHA1: 94f5c6354b77e6faa0a142f559890c25f19726d0
-SHA256: 1d5540aff87040ccd33f8e0878f630f55fc5bcca97613668ffcae42298e66ab5
+MD5sum: 9a5f063182c63e71c98abf05888b3f17
+SHA1: fc5c739c3dc260bdb31fd932789699c3ee91ed37
+SHA256: 24125f14c9126124d163be82f0efbb12c97276c13e1e5741d25b5ccf61a852be
 Section: misc
 Priority: optional
 Description: Thème du bureau de Sira
@@ -191,15 +191,15 @@ Description: Thème du bureau de Sira
  fond d'écran Sira et écran d'accueil après la connexion.
 
 Package: sira-ui
-Version: 0.1.0+git20261225133522
+Version: 0.1.0+git20261225142120
 Architecture: amd64
 Maintainer: Mashoqapik <245049350+Mashoqapik@users.noreply.github.com>
 Depends: libc6, libstdc++6, libqt6core6t64 (>= 6.10), libqt6gui6, libqt6dbus6, libqt6widgets6, libqt6qml6, libqt6quick6, libkf6coreaddons6, libkf6configcore6, libkf6windowsystem6, libkdecorations3-6, kde-style-breeze, qml6-module-qtquick, qml6-module-qtquick-layouts, qml6-module-qtquick-controls, qml6-module-qtquick-window, qml6-module-qtquick-effects, fonts-inter
-Filename: ./sira-ui_0.1.0+git20261225133522_amd64.deb
-Size: 63576
-MD5sum: 16310f461682dc7c6a571e9aaa225c41
-SHA1: 1be8ff14a47235b62ea66f46e88d87c99b8278e3
-SHA256: 4fe3e40ab7a4fcb8a0e3475161d1adfee779e8e7c72d45954aa4093e799fcb28
+Filename: ./sira-ui_0.1.0+git20261225142120_amd64.deb
+Size: 63500
+MD5sum: 59e4eda2c59696635fa0ad3d0566e426
+SHA1: 2a3730893a930ca4481a2539b241e2958b2e77f8
+SHA256: 5b7409a36905220f3e8f0e28c78f4a0ea27dd7a95b98f4a9f76d063335306ac3
 Section: kde
 Priority: optional
 Description: Style commun de Sira
